@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>AutoRepuestos</title>
+<style>
+  @page { size: A4; margin: 2.5cm 2.5cm 2.5cm 3cm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 12pt; line-height: 1.5; color: #111; margin: 0; text-align: justify; }
+  h1, h2, h3, h4 { font-family: "Times New Roman", Times, serif; color: #111; }
+  h2 { font-size: 14pt; margin: 18px 0 8px; text-transform: uppercase; border-bottom: 1px solid #444; padding-bottom: 2px; }
+  h3 { font-size: 12pt; margin: 14px 0 6px; }
+  p { margin: 6px 0; }
+  ul, ol { margin: 6px 0 8px 28px; }
+  li { margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 10.5pt; }
+  th, td { border: 1px solid #333; padding: 5px 7px; vertical-align: top; text-align: left; }
+  th { background: #f2f2f2; font-weight: bold; }
+  pre, code { font-family: "Courier New", Courier, monospace; font-size: 9.5pt; }
+  pre { background: #f7f7f7; border: 1px solid #999; padding: 8px 10px; margin: 8px 0 10px; white-space: pre-wrap; word-wrap: break-word; line-height: 1.35; text-align: left; }
+  .cover {
+    min-height: 24.5cm;
+    border: 3px double #111;
+    padding: 28px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+  }
+  .cover-top { margin-top: 10px; }
+  .cover-top .uni { font-size: 16pt; font-weight: bold; letter-spacing: 0.5px; margin: 0; }
+  .cover-top .fac { font-size: 13pt; margin: 4px 0; }
+  .cover-top .mat { font-size: 12pt; margin: 10px 0 0; }
+  .cover-mid { margin: 40px 0; }
+  .cover-mid .tipo { font-size: 16pt; font-weight: bold; margin: 0 0 10px; }
+  .cover-mid .titulo { font-size: 20pt; font-weight: bold; margin: 8px 0; letter-spacing: 1px; }
+  .cover-mid .sub { font-size: 13pt; margin: 8px 0; }
+  .cover-bottom { margin-bottom: 10px; font-size: 12pt; }
+  .cover-bottom p { margin: 6px 0; text-align: center; }
+  .page-break { page-break-before: always; }
+  .screenshot { width: 100%; border: 1px solid #555; margin: 6px 0 4px; }
+  .caption { font-size: 10pt; color: #333; margin: 0 0 10px; text-align: center; font-style: italic; }
+  .small { font-size: 10.5pt; }
+  .note { font-size: 10pt; color: #333; }
+  .center { text-align: center; }
+</style>
+</head>
+<body>
+
+  <!-- CARATULA -->
+  <div class="cover">
+    <div class="cover-top">
+      <p class="uni">UNIVERSIDAD PRIVADA DOMINGO SAVIO</p>
+      <p class="fac">Facultad de Ingeniería</p>
+      <p class="mat">Materia: Diseño Web 2</p>
+    </div>
+    <div class="cover-mid">
+      <p class="tipo">PROYECTO FINAL</p>
+      <p class="sub">ENTREGABLE FINAL 01</p>
+      <p class="titulo">AutoRepuestos</p>
+      <p class="sub">Sistema web de catálogo y cotización de repuestos vehiculares</p>
+    </div>
+    <div class="cover-bottom">
+      <p><strong>Presentado por:</strong><br>Conde Carlos <br>Chavez Matias <br>Zamorano Sebastian <br> Rojas Saul</p>
+      <p><strong>Dirigido por el docente:</strong><br>Ing. Jaime Zambrana</p>
+      <p><strong>Gestión 2026</strong></p>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>1. Introducción</h2>
+  <p>El presente proyecto desarrolla <strong>AutoRepuestos</strong>, una aplicación web de tipo SPA (Single Page Application) orientada a un negocio real de venta de repuestos vehiculares. La solución permite visualizar un catálogo de repuestos, buscar y filtrar productos, agregarlos a una cotización y enviar una solicitud mediante un formulario validado. El proyecto integra los contenidos trabajados en las actividades de la materia: JavaScript moderno (ES6+), objetos/arrays/JSON, manipulación del DOM mediante Vue, eventos y formularios, consumo de datos con Axios y componentes con Vue.js + Vite.</p>
+
+  <h2>2. Objetivo</h2>
+  <p><strong>Objetivo general:</strong> Desarrollar una aplicación web funcional para la gestión de catálogo y cotización de repuestos de vehículos, aplicando JavaScript ES6+, Vue 3, Vite y Axios.</p>
+  <p><strong>Objetivos específicos:</strong></p>
+  <ul>
+    <li>Aplicar características ES6+ (arrow functions, template literals, destructuring, módulos y spread).</li>
+    <li>Organizar la información mediante objetos, arrays y un archivo JSON.</li>
+    <li>Implementar interacción de usuario con eventos y formularios validados.</li>
+    <li>Consumir datos con Axios y manejar estados de carga y error.</li>
+    <li>Construir la interfaz con componentes Vue y desplegarla en GitHub Pages.</li>
+  </ul>
+
+  <h2>3. Alcance y funcionalidades</h2>
+  <ul>
+    <li><strong>Catálogo:</strong> muestra repuestos con nombre, marca, categoría, vehículo, precio, stock e imagen.</li>
+    <li><strong>Búsqueda y filtros:</strong> por texto (nombre/marca/vehículo/categoría), por categoría y ordenamiento (precio/nombre).</li>
+    <li><strong>Cotización:</strong> agregar/quitar repuestos, cambiar cantidades controlando el stock y calcular el total.</li>
+    <li><strong>Formulario:</strong> datos del cliente con validación (nombre y teléfono obligatorios, correo opcional con formato válido).</li>
+    <li><strong>Estados de UI:</strong> indicador de carga, mensaje de error con opción de reintento y mensaje de “sin resultados”.</li>
+    <li><strong>Interfaz gráfica:</strong> diseño responsive con tema oscuro (negro/plomo) y fondo animado.</li>
+  </ul>
+
+  <h2>4. Tecnologías y herramientas</h2>
+  <table>
+    <tr><th>Tecnología</th><th>Uso en el proyecto</th></tr>
+    <tr><td>HTML5 / CSS3</td><td>Estructura base (index.html) y estilos globales/responsive (style.css).</td></tr>
+    <tr><td>JavaScript ES6+</td><td>Lógica de filtros, cotización, validaciones y utilidades.</td></tr>
+    <tr><td>Vue 3 (Composition API)</td><td>Componentes reactivos, estado (<code>ref</code>/<code>reactive</code>), propiedades calculadas y eventos.</td></tr>
+    <tr><td>Vite</td><td>Entorno de desarrollo y generación del build de producción.</td></tr>
+    <tr><td>Axios</td><td>Consumo HTTP del archivo JSON del catálogo.</td></tr>
+    <tr><td>GitHub Pages + Actions</td><td>Hosting y despliegue automático del build.</td></tr>
+  </table>
+
+  <h2>5. Arquitectura y estructura del proyecto</h2>
+  <pre>autorepuestos/
+├─ public/data/repuestos.json      (catálogo JSON consumido por Axios)
+├─ src/
+│  ├─ components/
+│  │  ├─ AppHeader.vue             (encabezado y navegación)
+│  │  ├─ ProductFilter.vue         (búsqueda, categoría y orden)
+│  │  ├─ ProductList.vue           (listado / estado vacío)
+│  │  ├─ ProductCard.vue           (tarjeta de repuesto)
+│  │  ├─ QuoteForm.vue             (cotización + formulario validado)
+│  │  └─ AppFooter.vue             (pie de página)
+│  ├─ services/api.js              (cliente Axios)
+│  ├─ App.vue                      (estado principal y lógica)
+│  ├─ main.js                      (montaje de la app)
+│  └─ style.css                    (estilos globales y fondo animado)
+├─ vite.config.js                  (base para GitHub Pages)
+└─ .github/workflows/deploy.yml    (deploy automático)</pre>
+  <div class="page-break"></div>
+  <h2>6. Aplicación de conceptos (arrays, arrows, template literals)</h2>
+  <p>La siguiente tabla indica dónde se aplican los conceptos solicitados, en qué archivo/función y cuál es su propósito dentro del proyecto.</p>
+
+  <h3>6.1 Arrow functions (funciones flecha)</h3>
+  <table>
+    <tr><th>Archivo / función</th><th>Uso</th><th>Qué hace</th></tr>
+    <tr><td><code>src/services/api.js</code> → <code>getRepuestos = async () =&gt; { ... }</code></td><td>Arrow function asíncrona</td><td>Solicita el catálogo al archivo JSON mediante Axios.</td></tr>
+    <tr><td><code>src/App.vue</code> → <code>cargarRepuestos</code>, <code>limpiarFiltros</code>, <code>agregarACotizacion</code>, <code>quitarDeCotizacion</code>, <code>cambiarCantidad</code>, <code>limpiarCotizacion</code>, <code>irACotizacion</code></td><td>Arrow functions</td><td>Controlan la carga de datos, filtros, acciones de la cotización y navegación por scroll.</td></tr>
+    <tr><td><code>src/App.vue</code> → <code>categorias</code>, <code>repuestosFiltrados</code>, <code>totalItemsCotizacion</code> (computed)</td><td>Arrow functions + callbacks</td><td>Calculan categorías, listado filtrado/ordenado y total de unidades.</td></tr>
+    <tr><td><code>src/components/ProductCard.vue</code> → <code>formatPrecio</code>, <code>stockLabel</code>, <code>agregar</code></td><td>Arrow functions</td><td>Formatea el precio, determina el estado del stock y emite el evento de agregar.</td></tr>
+    <tr><td><code>src/components/QuoteForm.vue</code> → <code>formatPrecio</code>, <code>validar</code>, <code>enviar</code>, <code>onCantidad</code>, <code>generarNumero</code></td><td>Arrow functions</td><td>Validan el formulario, generan la cotización y manejan eventos.</td></tr>
+    <tr><td><code>src/components/ProductFilter.vue</code> → <code>onBusqueda</code>, <code>onCategoria</code>, <code>onOrden</code></td><td>Arrow functions</td><td>Capturan los eventos de los inputs/selects y envían los valores al componente padre.</td></tr>
+  </table>
+
+  <h3>6.2 Arrays (arreglos) y métodos</h3>
+  <table>
+    <tr><th>Método / uso</th><th>Archivo / función</th><th>Qué hace</th></tr>
+    <tr><td><code>map()</code></td><td><code>App.vue</code> → <code>categorias</code></td><td>Extrae la categoría de cada repuesto para construir la lista de categorías.</td></tr>
+    <tr><td><code>filter()</code></td><td><code>App.vue</code> → <code>repuestosFiltrados</code></td><td>Filtra repuestos por texto y por categoría seleccionada.</td></tr>
+    <tr><td><code>sort()</code></td><td><code>App.vue</code> → <code>categorias</code> y <code>repuestosFiltrados</code></td><td>Ordena categorías alfabéticamente y productos por precio/nombre/relevancia.</td></tr>
+    <tr><td><code>find()</code></td><td><code>App.vue</code> → <code>agregarACotizacion</code>, <code>cambiarCantidad</code></td><td>Busca si un repuesto ya existe en la cotización para actualizarlo.</td></tr>
+    <tr><td><code>reduce()</code></td><td><code>App.vue</code> → <code>totalItemsCotizacion</code>; <code>QuoteForm.vue</code> → <code>total</code>, <code>totalUnidades</code></td><td>Calcula totales acumulados (unidades y monto total).</td></tr>
+    <tr><td><code>filter()</code></td><td><code>App.vue</code> → <code>quitarDeCotizacion</code></td><td>Elimina un repuesto de la cotización por su id.</td></tr>
+    <tr><td><code>push()</code></td><td><code>App.vue</code> → <code>agregarACotizacion</code></td><td>Agrega un nuevo objeto repuesto al arreglo de cotización.</td></tr>
+    <tr><td><code>Array.isArray()</code></td><td><code>App.vue</code> → <code>cargarRepuestos</code></td><td>Valida que la respuesta cargada sea un arreglo antes de usarla.</td></tr>
+    <tr><td><code>map()</code></td><td><code>QuoteForm.vue</code> → <code>enviar()</code></td><td>Transforma los items de cotización al formato del payload (JSON) a enviar/registrar.</td></tr>
+  </table>
+
+  <h3>6.3 Template literals (backticks / comillas invertidas)</h3>
+  <table>
+    <tr><th>Archivo</th><th>Ejemplo</th><th>Qué hace</th></tr>
+    <tr><td><code>src/components/ProductCard.vue</code></td><td><code>`Últimas ${props.producto.stock} uds.`</code></td><td>Muestra el stock disponible insertando el valor dinámicamente.</td></tr>
+    <tr><td><code>src/components/ProductCard.vue</code></td><td><code>`En stock (${props.producto.stock})`</code></td><td>Muestra el stock cuando hay unidades suficientes.</td></tr>
+    <tr><td><code>src/components/QuoteForm.vue</code></td><td><code>`COT-${fecha}-${rand}`</code></td><td>Genera un número de cotización único combinando fecha y número aleatorio.</td></tr>
+    <tr><td><code>src/components/QuoteForm.vue</code></td><td><code>`qty-${item.id}`</code> / <code>:id="`qty-${item.id}`"</code></td><td>Crea IDs dinámicos para los inputs de cantidad de cada producto.</td></tr>
+  </table>
+  <p class="small note"><strong>Nota:</strong> Los template literals usan backticks (<code>`</code>) y permiten insertar variables con <code>${...}</code>, lo que evita concatenaciones largas.</p>
+
+  <h3>6.4 Otros conceptos ES6+ aplicados</h3>
+  <table>
+    <tr><th>Concepto</th><th>Archivo</th><th>Aplicación</th></tr>
+    <tr><td>Destructuring</td><td><code>api.js</code>, <code>App.vue</code>, <code>QuoteForm.vue</code></td><td><code>const { data } = await api.get(...)</code>, <code>cambiarCantidad({ id, cantidad })</code>, <code>map(({ id, nombre, precio, cantidad }) =&gt; ...)</code>.</td></tr>
+    <tr><td>Spread operator</td><td><code>App.vue</code>, <code>QuoteForm.vue</code></td><td><code>[...resultado].sort(...)</code> copia el arreglo antes de ordenar; <code>{ ...form }</code> copia el objeto del formulario.</td></tr>
+    <tr><td>Módulos import/export</td><td><code>main.js</code>, <code>api.js</code>, <code>App.vue</code></td><td>Organiza el código en módulos reutilizables.</td></tr>
+    <tr><td>async/await + try/catch</td><td><code>api.js</code>, <code>App.vue</code></td><td>Controla la petición asíncrona y el manejo de errores.</td></tr>
+  </table>
+  <h2>7. Código principal (evidencia)</h2>
+
+  <h3>7.1 Consumo de API con Axios (api.js)</h3>
+  <pre>import axios from 'axios'
+
+const api = axios.create({
+  baseURL: import.meta.env.BASE_URL,
+  timeout: 10000,
+})
+
+export const getRepuestos = async () =&gt; {
+  const { data } = await api.get('data/repuestos.json')
+  return data
+}</pre>
+
+  <h3>7.2 Carga, filtros y arreglos (App.vue)</h3>
+  <pre>const cargarRepuestos = async () =&gt; {
+  cargando.value = true
+  error.value = ''
+  try {
+    const data = await getRepuestos()
+    repuestos.value = Array.isArray(data) ? data : []
+  } catch (err) {
+    error.value = 'No se pudo cargar el catálogo de repuestos. Verifica tu conexión o intenta nuevamente.'
+  } finally {
+    cargando.value = false
+  }
+}
+
+const categorias = computed(() =&gt; {
+  const set = new Set(repuestos.value.map((r) =&gt; r.categoria))
+  return Array.from(set).sort((a, b) =&gt; a.localeCompare(b))
+})
+
+const repuestosFiltrados = computed(() =&gt; {
+  const termino = busqueda.value.trim().toLowerCase()
+  let resultado = repuestos.value.filter((r) =&gt; {
+    const coincideTexto = !termino || r.nombre.toLowerCase().includes(termino) ||
+      r.vehiculo.toLowerCase().includes(termino) || r.marca.toLowerCase().includes(termino) ||
+      r.categoria.toLowerCase().includes(termino)
+    const coincideCategoria = !categoriaSeleccionada.value || r.categoria === categoriaSeleccionada.value
+    return coincideTexto &amp;&amp; coincideCategoria
+  })
+  resultado = [...resultado].sort((a, b) =&gt; { /* orden por precio o nombre */ })
+  return resultado
+})</pre>
+
+  <h3>7.3 Cotización (find, filter, reduce) y formulario (App.vue / QuoteForm.vue)</h3>
+  <pre>// App.vue: agregar / quitar / total
+const agregarACotizacion = (producto) =&gt; {
+  const existente = cotizacion.value.find((item) =&gt; item.id === producto.id)
+  if (existente) { if (existente.cantidad &lt; producto.stock) existente.cantidad += 1 }
+  else { cotizacion.value.push({ id: producto.id, nombre: producto.nombre, marca: producto.marca,
+    precio: producto.precio, imagen: producto.imagen, stock: producto.stock, cantidad: 1 }) }
+}
+const quitarDeCotizacion = (id) =&gt; { cotizacion.value = cotizacion.value.filter((item) =&gt; item.id !== id) }
+const totalItemsCotizacion = computed(() =&gt; cotizacion.value.reduce((acc, item) =&gt; acc + item.cantidad, 0))
+
+// QuoteForm.vue: template literals + objeto (payload)
+const numero = `COT-${Date.now().toString().slice(-6)}-${Math.floor(100 + Math.random() * 900)}`
+const payload = { numero, cliente: { ...form },
+  items: props.items.map(({ id, nombre, precio, cantidad }) =&gt; ({ id, nombre, precio, cantidad, subtotal: precio * cantidad })),
+  total: total.value, fecha: new Date().toISOString() }
+console.log('Cotización generada:', payload)</pre>
+
+  <div class="page-break"></div>
+  <h2>8. Verificación y pruebas (consola F12)</h2>
+  <p>Antes del despliegue se realizaron pruebas en entorno local con Vite (<code>http://localhost:5173/autorepuestos/</code>). Se verificó el funcionamiento desde el navegador con las herramientas de desarrollo (F12).</p>
+  <table>
+    <tr><th>Prueba</th><th>Resultado esperado</th><th>Resultado</th></tr>
+    <tr><td>Carga inicial de la página</td><td>La app renderiza sin errores</td><td>Correcto</td></tr>
+    <tr><td>Console (F12)</td><td>Sin errores en rojo</td><td>Correcto (solo mensajes informativos de Vite en desarrollo)</td></tr>
+    <tr><td>Network (F12) - <code>repuestos.json</code></td><td>Respuesta HTTP 200</td><td>Correcto (HTTP 200)</td></tr>
+    <tr><td>Búsqueda / filtro / orden</td><td>La lista se actualiza según criterio</td><td>Correcto</td></tr>
+    <tr><td>Agregar/quitar/cantidad en cotización</td><td>Se actualiza el carrito y el total</td><td>Correcto</td></tr>
+    <tr><td>Formulario vacío</td><td>Muestra validaciones</td><td>Correcto</td></tr>
+    <tr><td>Formulario válido</td><td>Genera cotización y muestra número</td><td>Correcto</td></tr>
+    <tr><td>Console al enviar cotización</td><td>Imprime el objeto <code>Cotización generada</code></td><td>Correcto (payload JSON en consola)</td></tr>
+    <tr><td>Build de producción</td><td>Compila sin errores</td><td>Correcto (<code>npm run build</code>)</td></tr>
+  </table>
+
+  <h3>Pasos de verificación (F12)</h3>
+  <ol>
+    <li>Abrir la aplicación y presionar <strong>F12</strong> → pestaña <strong>Console</strong>: comprobar que no existan errores en rojo.</li>
+    <li>Ir a <strong>Network</strong>, recargar y verificar que <code>repuestos.json</code> responda con estado <strong>200</strong>.</li>
+    <li>Realizar una búsqueda, aplicar un filtro y cambiar el orden para confirmar el uso de arrays y renderizado reactivo.</li>
+    <li>Agregar productos a la cotización, modificar cantidades y eliminar un ítem.</li>
+    <li>Enviar el formulario vacío para ver validaciones; luego completarlo correctamente y revisar en Console el objeto <code>Cotización generada</code>.</li>
+  </ol>
+
+  <h2>9. Capturas de pantalla</h2>
+  <img class="screenshot" src="captura-home.png" alt="Pantalla principal" />
+  <p class="caption">Figura 1. Pantalla principal (hero y catálogo) con tema oscuro negro/plomo y fondo animado.</p>
+
+  <img class="screenshot" src="captura-catalogo.png" alt="Catálogo de repuestos" />
+  <p class="caption">Figura 2. Catálogo con búsqueda, filtros y tarjetas de repuestos cargados desde JSON con Axios.</p>
+
+  <img class="screenshot" src="captura-cotizacion.png" alt="Cotización y formulario" />
+  <p class="caption">Figura 3. Sección de cotización y formulario con validación de datos.</p>
+
+  <h2>10. Despliegue en GitHub Pages</h2>
+  <ol>
+    <li>Configurar la propiedad <code>base: '/NOMBRE-DEL-REPO/'</code> en <code>vite.config.js</code>.</li>
+    <li>Subir el proyecto a un repositorio en GitHub (rama <code>main</code>).</li>
+    <li>En GitHub: <strong>Settings → Pages → Source: GitHub Actions</strong>.</li>
+    <li>El workflow <code>.github/workflows/deploy.yml</code> ejecuta la instalación y el build, y publica la carpeta <code>dist</code>.</li>
+  </ol>
+  <pre>npm install
+npm run dev
+npm run build</pre>
+
+  <h2>11. Conclusión</h2>
+  <p>El proyecto <strong>AutoRepuestos</strong> cumple con los requisitos de la asignatura Diseño Web 2 al integrar JavaScript moderno (ES6+), el uso de objetos, arrays y JSON, la gestión de eventos y formularios, el consumo de datos con Axios y la construcción de una interfaz basada en componentes con Vue.js y Vite. Además, se verificó su funcionamiento mediante pruebas locales y revisión en consola (F12), quedando la aplicación lista para su publicación en GitHub Pages.</p>
+
+  <h2>12. Recomendaciones</h2>
+  <ul>
+    <li>Persistir la cotización en <code>localStorage</code> para no perder datos al recargar.</li>
+    <li>Conectar el catálogo a una API/backend real con base de datos.</li>
+    <li>Agregar paginación y más filtros (rango de precio, marca).</li>
+    <li>Integrar envío real de cotización por WhatsApp o correo electrónico.</li>
+  </ul>
+
+  <p class="note"><strong>Repositorio:</strong> (pegar URL de GitHub) &nbsp;|&nbsp; <strong>GitHub Pages:</strong> (pegar URL publicada)</p>
+</body>
+</html>

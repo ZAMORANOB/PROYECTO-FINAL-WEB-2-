@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "nombre": "Pastillas de freno delanteras",
+    "categoria": "Frenos",
+    "vehiculo": "Toyota Corolla 2018-2022",
+    "marca": "Brembo",
+    "precio": 185,
+    "stock": 12,
+    "imagen": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Juego de pastillas cerámicas de alto rendimiento para eje delantero."
+  },
+  {
+    "id": 2,
+    "nombre": "Disco de freno ventilado",
+    "categoria": "Frenos",
+    "vehiculo": "Nissan Sentra 2016-2020",
+    "marca": "TRW",
+    "precio": 260,
+    "stock": 8,
+    "imagen": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Disco ventilado de 280mm, mayor disipación de calor y durabilidad."
+  },
+  {
+    "id": 3,
+    "nombre": "Filtro de aceite",
+    "categoria": "Motor",
+    "vehiculo": "Toyota Hilux 2015-2023",
+    "marca": "Mann Filter",
+    "precio": 45,
+    "stock": 30,
+    "imagen": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Filtro de aceite de alta eficiencia, protege el motor de impurezas."
+  },
+  {
+    "id": 4,
+    "nombre": "Bujía de iridio",
+    "categoria": "Motor",
+    "vehiculo": "Suzuki Swift 2017-2023",
+    "marca": "NGK",
+    "precio": 65,
+    "stock": 40,
+    "imagen": "https://images.unsplash.com/photo-1615906655593-ad0386982a0f?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Bujía de iridio para mejor encendido y ahorro de combustible."
+  },
+  {
+    "id": 5,
+    "nombre": "Amortiguador delantero",
+    "categoria": "Suspensión",
+    "vehiculo": "Kia Sportage 2016-2021",
+    "marca": "Monroe",
+    "precio": 420,
+    "stock": 6,
+    "imagen": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Amortiguador hidráulico de gas, mejora la estabilidad y confort."
+  },
+  {
+    "id": 6,
+    "nombre": "Rótula de suspensión",
+    "categoria": "Suspensión",
+    "vehiculo": "Hyundai Tucson 2015-2020",
+    "marca": "Moog",
+    "precio": 95,
+    "stock": 15,
+    "imagen": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Rótula reforzada para brazo de suspensión inferior."
+  },
+  {
+    "id": 7,
+    "nombre": "Batería 12V 60Ah",
+    "categoria": "Eléctrico",
+    "vehiculo": "Universal",
+    "marca": "Bosch",
+    "precio": 520,
+    "stock": 10,
+    "imagen": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Batería libre de mantenimiento con alta corriente de arranque."
+  },
+  {
+    "id": 8,
+    "nombre": "Alternador 90A",
+    "categoria": "Eléctrico",
+    "vehiculo": "Chevrolet Sail 2016-2022",
+    "marca": "Denso",
+    "precio": 680,
+    "stock": 4,
+    "imagen": "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Alternador remanufacturado certificado, garantía 6 meses."
+  },
+  {
+    "id": 9,
+    "nombre": "Kit de embrague",
+    "categoria": "Motor",
+    "vehiculo": "Volkswagen Gol 2015-2020",
+    "marca": "Sachs",
+    "precio": 750,
+    "stock": 5,
+    "imagen": "https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Kit completo: disco, prensa y rodamiento collarín."
+  },
+  {
+    "id": 10,
+    "nombre": "Espejo lateral derecho",
+    "categoria": "Accesorios",
+    "vehiculo": "Toyota Hilux 2016-2023",
+    "marca": "Depo",
+    "precio": 210,
+    "stock": 7,
+    "imagen": "https://images.unsplash.com/photo-1542362567-b07e54358753?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Espejo con ajuste eléctrico y luz direccional integrada."
+  },
+  {
+    "id": 11,
+    "nombre": "Faro delantero izquierdo",
+    "categoria": "Eléctrico",
+    "vehiculo": "Nissan Frontier 2018-2022",
+    "marca": "TYC",
+    "precio": 390,
+    "stock": 6,
+    "imagen": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Faro halógeno OEM, incluye regulador de altura."
+  },
+  {
+    "id": 12,
+    "nombre": "Aceite sintético 5W-30 (4L)",
+    "categoria": "Motor",
+    "vehiculo": "Universal",
+    "marca": "Castrol",
+    "precio": 165,
+    "stock": 25,
+    "imagen": "https://images.unsplash.com/photo-1635784063388-1e68e2d1b83a?w=600&q=80&auto=format&fit=crop",
+    "descripcion": "Aceite 100% sintético, protección superior para motores modernos."
+  }
+]
