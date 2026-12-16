@@ -7,7 +7,7 @@
     "marca": "Brembo",
     "precio": 185,
     "stock": 12,
-    "imagen": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Juego de pastillas cerámicas de alto rendimiento para eje delantero."
   },
   {
@@ -18,7 +18,7 @@
     "marca": "TRW",
     "precio": 260,
     "stock": 8,
-    "imagen": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=80&auto=format&fit=crop",
     "descripcion": "Disco ventilado de 280mm, mayor disipación de calor y durabilidad."
   },
   {
@@ -29,7 +29,7 @@
     "marca": "Mann Filter",
     "precio": 45,
     "stock": 30,
-    "imagen": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/13065690/pexels-photo-13065690.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Filtro de aceite de alta eficiencia, protege el motor de impurezas."
   },
   {
@@ -40,7 +40,7 @@
     "marca": "NGK",
     "precio": 65,
     "stock": 40,
-    "imagen": "https://images.unsplash.com/photo-1615906655593-ad0386982a0f?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/4116220/pexels-photo-4116220.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Bujía de iridio para mejor encendido y ahorro de combustible."
   },
   {
@@ -51,7 +51,7 @@
     "marca": "Monroe",
     "precio": 420,
     "stock": 6,
-    "imagen": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/4480505/pexels-photo-4480505.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Amortiguador hidráulico de gas, mejora la estabilidad y confort."
   },
   {
@@ -62,7 +62,7 @@
     "marca": "Moog",
     "precio": 95,
     "stock": 15,
-    "imagen": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/6870313/pexels-photo-6870313.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Rótula reforzada para brazo de suspensión inferior."
   },
   {
@@ -73,7 +73,7 @@
     "marca": "Bosch",
     "precio": 520,
     "stock": 10,
-    "imagen": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/97075/pexels-photo-97075.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Batería libre de mantenimiento con alta corriente de arranque."
   },
   {
@@ -84,7 +84,7 @@
     "marca": "Denso",
     "precio": 680,
     "stock": 4,
-    "imagen": "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/159293/car-engine-motor-clean-customized-159293.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Alternador remanufacturado certificado, garantía 6 meses."
   },
   {
@@ -95,7 +95,7 @@
     "marca": "Sachs",
     "precio": 750,
     "stock": 5,
-    "imagen": "https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/3642618/pexels-photo-3642618.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Kit completo: disco, prensa y rodamiento collarín."
   },
   {
@@ -106,7 +106,7 @@
     "marca": "Depo",
     "precio": 210,
     "stock": 7,
-    "imagen": "https://images.unsplash.com/photo-1542362567-b07e54358753?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/244553/pexels-photo-244553.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Espejo con ajuste eléctrico y luz direccional integrada."
   },
   {
@@ -117,7 +117,7 @@
     "marca": "TYC",
     "precio": 390,
     "stock": 6,
-    "imagen": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.pexels.com/photos/65623/vehicle-chrome-technology-automobile-65623.jpeg?auto=compress&cs=tinysrgb&w=600",
     "descripcion": "Faro halógeno OEM, incluye regulador de altura."
   },
   {
@@ -128,7 +128,7 @@
     "marca": "Castrol",
     "precio": 165,
     "stock": 25,
-    "imagen": "https://images.unsplash.com/photo-1635784063388-1e68e2d1b83a?w=600&q=80&auto=format&fit=crop",
+    "imagen": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&q=80&auto=format&fit=crop",
     "descripcion": "Aceite 100% sintético, protección superior para motores modernos."
   }
 ]
