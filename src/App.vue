@@ -26,6 +26,8 @@ const cargarRepuestos = async () => {
     const data = await getRepuestos()
     // Validamos que la respuesta sea un arreglo de objetos.
     repuestos.value = Array.isArray(data) ? data : []
+    console.log('✅ AutoRepuestos: todo está funcionando correctamente.')
+    console.log(`📦 Catálogo cargado: ${repuestos.value.length} productos | Categorías: ${categorias.value.length}`)
   } catch (err) {
     console.error('Error al cargar repuestos:', err)
     error.value =
